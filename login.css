@@ -1,0 +1,396 @@
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #e0e0e0;
+    height:10vh;
+    -webkit-box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+header .logo_videobelajar {
+    width: 200px;
+    margin-left: 0rem;
+    margin:1rem;
+    height: auto;
+}
+
+.content_login {
+    background-color: #FFFDF3;
+    min-height: calc(100vh - 10vh);
+    display:flex;
+    justify-content:center;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.login_form {
+    margin-top: 2rem;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:24px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #00000020;
+    width:320px;
+    height:514px;
+}
+
+.login_form .title_login{
+    font-family: 'DM Sans';
+    font-weight:200;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    align-items:center;
+    color:rgba(51, 51, 51, 0.68);
+    font-size:14px;
+    font-weight:400;
+}
+
+.login_form .title_login h1{
+    font-family: 'Poppins';
+    font-weight:600;
+    font-style:normal;
+    font-size:24px;
+    color:rgba(34, 35, 37, 1);
+}
+
+.inputs_form .forgotpassword{
+    color:rgba(51, 51, 51, 0.68);
+    font-family: 'DM Sans';
+    font-size:14px;
+    font-weight:500;
+    text-align:right;
+    text-decoration:none;
+}
+
+.atau_line{
+    display:flex;
+    align-items:center;
+    gap:0.625rem;
+}
+
+.atau_line p{
+    font-family: 'DM Sans';
+    font-size:14px;
+    color:#4A505C;
+}
+
+.atau_line .line{
+    width:100%;
+    height:1px;
+    background-color:#00000020;
+}
+
+.passwords, .emails{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+}
+
+.passwords span, .emails span{
+    color:#D32E1F;
+}
+
+.passwords .input-password, .emails .input-email{
+    width:auto;
+    border:1px solid #00000020;
+    height:45px;
+    font-size:16px;
+    border-radius:6px;
+    padding:0 10px;
+    transition: 0.2s;
+}
+
+.passwords .input-password:focus, .emails .input-email:focus{
+    border: 1px solid rgba(62, 207, 76, 1); 
+    outline:none;
+}
+
+.passwords .input-password{
+  -webkit-text-security: square; /* Example for a square mask */
+  text-security: square;
+}
+
+.passwords label, .emails label{
+    font-family: 'DM Sans';
+    font-size:14px;
+    color:rgba(51, 51, 51, 0.68);
+    padding-bottom:8px;
+}
+
+.passwords .eyeslash{
+    width:20px;
+    height:auto;
+    cursor:pointer;
+    position:absolute;
+    right:10px;
+    top:50%;
+    padding:0;
+    background-color:transparent;
+    border:none;
+    fill:rgba(58, 53, 65, 0.38);
+}
+
+.inputs_form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.buttons_form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.main_content_login{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.buttons_form .masuk_button{
+    background-color:rgba(62, 207, 76, 1);
+    border:none;
+    border-radius:10px;
+    height:34px;
+    color:white;
+    font-family: 'DM Sans';
+    font-weight:700;
+}
+
+.buttons_form .daftar_button{
+    background-color:rgba(226, 252, 217, 0.8);
+    border:none;
+    color:rgba(62, 207, 76, 1);
+    border-radius:10px;
+    height:34px;
+    font-family: 'DM Sans';
+    font-weight:700;
+}
+
+.buttons_form .google_button{
+    background-color:white;
+    border:none;
+    color:rgba(74, 80, 92, 1);
+    border-radius:10px;
+    border: 1px solid #00000020;
+    height:34px;
+    font-family: 'DM Sans';
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+}
+
+.buttons_form .google_button img{
+    width:15px;
+    height:auto;
+}
+
+@media only screen and (min-width: 1200px) {
+    body{
+        display:flex;
+        flex-direction:column;
+    }
+
+    header{
+        background-color:white;
+        border-bottom:1px solid #e0e0e0;
+        background-color:white;
+        padding:50px 50px;
+        height:10vh;
+    }
+
+    header .logo_videobelajar{
+        width:250px;
+        margin:0.7rem;
+        margin-left:10rem;
+        height:auto;
+    }
+
+    .content_login{
+        background-color:rgba(255, 253, 243, 1);
+        min-height: calc(100vh - 10vh);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .login_form{
+        background-color:white;
+        padding:36px;
+        width:590px;
+        border:1px solid #00000020;
+    }
+
+    .login_form .title_login{
+        font-family: 'DM Sans';
+        font-weight:200;
+        display:flex;
+        flex-direction:column;
+        gap:16px;
+        align-items:center;
+        color:#333333;
+    }
+
+    .login_form .title_login h1{
+        font-family: 'Poppins';
+        font-weight:600;
+        font-style:normal;
+        font-size:32px;
+    }
+
+    .atau_line{
+        display:flex;
+        align-items:center;
+        gap:0.625rem;
+    }
+
+    .atau_line .line{
+        width:100%;
+        height:1px;
+        background-color:#00000020;
+    }
+
+    .passwords, .emails{
+        position:relative;
+    }
+
+    .passwords .input-password, .emails .input-email{
+        width:100%;
+        border:1px solid #00000020;
+        height:45px;
+        padding:0px 10px;
+        border-radius:4px;
+    }
+
+    .passwords label, .emails label{
+        font-family: 'DM Sans';
+        font-size:16px;
+        color:rgba(51, 51, 51, 0.68);
+        padding-bottom:8px;
+    }
+
+    .inputs_form .forgotpassword{
+        color:rgba(51, 51, 51, 0.68);
+        font-family: 'DM Sans';
+        font-size:15px;
+        font-weight:500;
+        text-align:right;
+        text-decoration:none;
+    }
+
+    .passwords .eyeslash{
+        width:20px;
+        height:auto;
+        cursor:pointer;
+        position:absolute;
+        right:10px;
+        top:52%;
+        padding:0;
+        background-color:transparent;
+        border:none;
+        color:#00000020;
+    }
+
+    .buttons_form .masuk_button{
+        background-color:rgba(62, 207, 76, 1);
+        border:none;
+        border-radius:10px;
+        height:42px;
+        font-size:16px;
+        color:white;
+        font-family: 'DM Sans';
+        font-weight:700;
+    }
+
+    .buttons_form .daftar_button{
+        background-color:rgba(226, 252, 217, 0.8);
+        border:none;
+        color:rgba(62, 207, 76, 1);
+        border-radius:10px;
+        font-size:16px;
+        height:42px;
+        font-family: 'DM Sans';
+        font-weight:700;
+    }
+
+    .buttons_form .google_button{
+        background-color:white;
+        border:none;
+        color:rgba(74, 80, 92, 1);
+        border-radius:10px;
+        border: 1px solid #00000020;
+        height:42px;
+        font-size:16px;
+        font-family: 'DM Sans';
+        font-weight:700;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap:8px;
+    }
+
+    .atau_line p{
+        font-family: 'DM Sans';
+        font-size:16px;
+        color:#4A505C;
+    }
+}
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
